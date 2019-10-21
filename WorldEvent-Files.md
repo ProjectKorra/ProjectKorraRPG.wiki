@@ -1,7 +1,7 @@
 A guide for the options in a WorldEvent YAML file.
 
 First, here is what an empty WorldEvent file should have:
-```
+```yaml
 name:
 description:
 aliases:
@@ -40,7 +40,7 @@ The modifier option is the numerical value to buff or nerf abilities in the spec
 The attributes option is a list of ability attributes to modify using the modifier option. If you're looking for a specific part of an ability you want to modify, look at the code. Any variable with the Attribute annotation can be modified using the name it gives. Some general attributes are `Damage`, `Range`, `Knockback`, `ChargeTime`, `Duration`, `Speed`, etc.
 
 Each item in the list is composed of two parts: the attribute and the operation to use. Acceptable operations are `MULTIPLICATION`, `DIVISION`, `ADDITION`, and `SUBTRACTION`. The attribute and operation are bound together with `::`. An example list would look like:
-```
+```yaml
 attributes:
 - Damage::MULTIPLICATION
 - Range::MULTIPLICATION
